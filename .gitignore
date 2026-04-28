@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+# Local exports and office temp files
+*.xlsx
+*.csv
+~$*
+
+# Local environment files
+.env
+.venv/
+venv/
